@@ -1,4 +1,6 @@
-Let's create an easy customizable carousel with indicator from scratch in React Native.
+Let's create an easy customizable carousel with indicator from scratch in React Native for Android and iOS.
+
+Demo: https://snack.expo.io/Sk8qkFw6N
 
 First, create two variables. The variable **slides** will storage a list of dictionaries containing images and texts for our carousel, and the variable **itemActive** will storage the item which is active.
 
